@@ -6,10 +6,6 @@ It is also literally a black box, if you print it in black.
 
 <img src="images/jetson-front.png" width="560" alt="Jetson Orin Nano Developer Kit sitting in an orange tray, with a black cover raised above it">
 
-| Closed, front | Closed, ports side |
-|---|---|
-| ![Closed case with the Jetson inside, seen from the front](images/jetson-closed.png) | ![Closed case with the Jetson inside, seen from the ports side](images/jetson-closed-ports.png) |
-
 *Computer renderings. The Jetson shown is NVIDIA's published 3D model of the kit.*
 
 > **Check your board first.** This case is for the **Jetson Orin Nano Developer Kit**, with its stock fan and the black plastic frame it ships in. It does **not** fit the original Jetson Nano, a bare Orin module, or third-party carrier boards.
@@ -55,7 +51,6 @@ The tray prints flat on its base. The cover prints upside down, with the fan gri
 |---|---|
 | Supports | None |
 | Material | PETG if you have it. PLA works too, but it is more likely to crack at the clips or soften near the heatsink |
-| Colour | Black, for obvious reasons |
 | Layer height | 0.2 mm |
 | Walls | 4 or more |
 | Cooling fan | Low, so the layers bond well. The clips depend on it |
