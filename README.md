@@ -90,17 +90,13 @@ To check a printed cover, measure these with calipers:
 
 ## Status
 
-Printed in PLA, assembled and working with a real developer kit. The printed copy has different text on the cover. The rest of the design is the same.
+Printed in PLA, assembled and working with a real developer kit.
 
 The fit was also checked in CAD against NVIDIA's 3D model of the kit, which is not included here. You can get it from NVIDIA.
 
-## About the text
-
-![Close-up of the engraved text LITERALLY A BLACK BOX](images/text-closeup.png)
-
-People call AI a "black box" because nobody can fully see how it makes its decisions. This one is **LITERALLY A BLACK BOX**. Printing it in any other colour is also funny 😄
-
 To remove the text, fill in the 0.6 mm deep letters in `step/cover.step`.
+
+Feel free to use. 
 
 ---
 
